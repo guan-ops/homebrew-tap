@@ -1,8 +1,8 @@
 cask "agent-signal-bar" do
-  version "1.1.1"
-  sha256 "3da0c32bbac76b1d90ff99a252d0cdd31bee53c63780cade4249447aee19cb7b"
+  version "1.7.0"
+  sha256 "4ea3215d446460a4ac27a72296bb1432ab00f002c732f9cd4211357318798237"
 
-  url "https://github.com/guan-ops/Agent-Signal-Bar/releases/download/v#{version}/AgentSignalLight-local.dmg"
+  url "https://github.com/guan-ops/Agent-Signal-Bar/releases/download/v#{version}/AgentSignalBar-v#{version}-macos-universal.dmg"
   name "Agent Signal Bar"
   desc "Local status lights for AI agents"
   homepage "https://github.com/guan-ops/Agent-Signal-Bar"
