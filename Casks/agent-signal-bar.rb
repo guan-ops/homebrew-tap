@@ -1,6 +1,6 @@
 cask "agent-signal-bar" do
-  version "1.7.0"
-  sha256 "4ea3215d446460a4ac27a72296bb1432ab00f002c732f9cd4211357318798237"
+  version "1.7.1"
+  sha256 "3789ed70d533247281ecb0a87da05f74ccce8641a14ba05b538c056184b42841"
 
   url "https://github.com/guan-ops/Agent-Signal-Bar/releases/download/v#{version}/AgentSignalBar-v#{version}-macos-universal.dmg"
   name "Agent Signal Bar"
